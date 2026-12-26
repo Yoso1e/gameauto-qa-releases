@@ -1,8 +1,16 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.12-d73c70e",
-  "sha256": "f9afe9a5567e73f4c78bae5eff54e988a76788ae18a2c98f6086fa85db7a68c5",
-  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.12-d73c70e.apk",
-  "notes": "Features 1-3 (app-scoped audio auto-mute, automatic error/crash logger, post-session archive + private cloud log sync) + Phase 2 (Local Automation Engine, reusable JSON profiles, Blind Timer Mode, Automation UI tab).",
-  "publishedAtUtc": "2026-12-26T17:07:49Z"
+  "versionCode": 13,
+  "versionName": "0.1.13-4d03d6d",
+  "sha256": "be8f30ca5dc6ff748c6019a274d35e385ec3cc9cf501a11f2b1ae19f1ae33a65",
+  "certSha256": "3b301637b947b0606fada79e49bd251f6e171830dd135b40ccdd93b954a65e02",
+  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.13-4d03d6d.apk",
+  "notes": "Direct GPU edge-to-edge fix + Live Direct Touch passthrough + GADP1 delta updater + Shizuku Game Mode perf probe + Phase 3 Event-Based Vision AI (Dry-Run default).",
+  "delta": {
+    "baseVersionCode": 12,
+    "baseSha256": "f9afe9a5567e73f4c78bae5eff54e988a76788ae18a2c98f6086fa85db7a68c5",
+    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-12-to-13.gadp1",
+    "patchSizeBytes": 2438668,
+    "patchSha256": "744a5bd994aceaeac9cf5c041a8dd438cee1e64c002306029d9659350a0f92ab",
+    "fullSizeBytes": 24362188
+  }
 }
