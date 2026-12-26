@@ -1,16 +1,16 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.14-43e0304",
-  "sha256": "205049e0dce1823106f62db0d1441336bb5e3ec1289bb856511aad90071fc749",
+  "versionCode": 17,
+  "versionName": "0.1.17-4f56a3d",
+  "sha256": "e92c1907e58c12e34ceaf3392af7030f6c00bd9266d22f7e32e8a1a129238822",
   "certSha256": "3b301637b947b0606fada79e49bd251f6e171830dd135b40ccdd93b954a65e02",
-  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.14-43e0304.apk",
-  "notes": "Live Direct Touch Record & Replay macro recorder compiling directly to Phase 2 JSON profiles + first live GADP1 delta patch (0.70 MB vs 24.44 MB full).",
+  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.17-4f56a3d.apk",
+  "notes": "Part 1 AI Auto-Mapper (Learn-Once, Play-Locally) + Phase 4 Rewarded Ads & Redirect/Exit Guards + Phase 5 Multi-Game & PSS Recovery + Phase 6 Thermal Governor, AI Offload %, Profile Backup & Soak Exporter.",
   "delta": {
-    "baseVersionCode": 13,
-    "baseSha256": "be8f30ca5dc6ff748c6019a274d35e385ec3cc9cf501a11f2b1ae19f1ae33a65",
-    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-13-to-14.gadp1",
-    "patchSizeBytes": 698790,
-    "patchSha256": "70dd0e92d0c550e9560ec9a7fb8e2afb07eade36235ed210e6eb6ceb39263d86",
-    "fullSizeBytes": 24444106
+    "baseVersionCode": 14,
+    "baseSha256": "205049e0dce1823106f62db0d1441336bb5e3ec1289bb856511aad90071fc749",
+    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-14-to-17.gadp1",
+    "patchSizeBytes": 2071400,
+    "patchSha256": "d29bab2820d7506489bdf4f178f3d8bbc54a6bd3098b4b5ad234487695216ea7",
+    "fullSizeBytes": 24870364
   }
 }
