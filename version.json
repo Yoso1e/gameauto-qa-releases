@@ -1,16 +1,21 @@
 {
-  "versionCode": 17,
-  "versionName": "0.1.17-4f56a3d",
-  "sha256": "e92c1907e58c12e34ceaf3392af7030f6c00bd9266d22f7e32e8a1a129238822",
+  "versionCode": 19,
+  "versionName": "0.1.19-8fe62a4",
+  "commitSha": "8fe62a436e8e2610ead1874296c2c3abe9cb9783",
+  "signingStatus": "PERSISTENT_QA_SIGNED",
   "certSha256": "3b301637b947b0606fada79e49bd251f6e171830dd135b40ccdd93b954a65e02",
-  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.17-4f56a3d.apk",
-  "notes": "Part 1 AI Auto-Mapper (Learn-Once, Play-Locally) + Phase 4 Rewarded Ads & Redirect/Exit Guards + Phase 5 Multi-Game & PSS Recovery + Phase 6 Thermal Governor, AI Offload %, Profile Backup & Soak Exporter.",
+  "apkFileName": "gameauto-phase1-qa-arm64-v0.1.19-8fe62a4.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.19-8fe62a4.apk",
+  "sha256": "d7e0364c5d97f06c7a0beab6393b9ce8d226788cfd487c78654c6760dea0dc1c",
+  "sizeBytes": 42009796,
+  "notes": "Part A Game-Agnostic Autonomous Pilot MVP: multi-currency PURCHASE_SAFETY, dynamic top/bottom banner exclusion, read-only PackageManifestInspector, bundled offline ML Kit OCR with no-Play-Services fallback, game-agnostic HudMetricParser + 4-signal self-calibrating button classifier, dynamic ad-end detection (no manual duration picker), Active Probe & Measure + Multi-Horizon ROI, and streamlined Autonomous Pilot UX with collapsible Advanced Tools.",
   "delta": {
-    "baseVersionCode": 14,
-    "baseSha256": "205049e0dce1823106f62db0d1441336bb5e3ec1289bb856511aad90071fc749",
-    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-14-to-17.gadp1",
-    "patchSizeBytes": 2071400,
-    "patchSha256": "d29bab2820d7506489bdf4f178f3d8bbc54a6bd3098b4b5ad234487695216ea7",
-    "fullSizeBytes": 24870364
+    "format": "GADP1",
+    "baseVersionCode": 17,
+    "baseSha256": "e92c1907e58c12e34ceaf3392af7030f6c00bd9266d22f7e32e8a1a129238822",
+    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-17-to-19.gadp1",
+    "patchSizeBytes": 15497170,
+    "patchSha256": "6de987b008a440d5fce17352518d1f719cac34c90185963ea97ca32bdd029a97",
+    "fullSizeBytes": 42009796
   }
 }
