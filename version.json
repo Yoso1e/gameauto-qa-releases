@@ -1,21 +1,21 @@
 {
-  "versionCode": 19,
-  "versionName": "0.1.19-8fe62a4",
-  "commitSha": "8fe62a436e8e2610ead1874296c2c3abe9cb9783",
+  "versionCode": 20,
+  "versionName": "0.1.20-f3487df",
+  "commitSha": "f3487df64ed64adcf1b71eca59e2ce8adb417ed1",
   "signingStatus": "PERSISTENT_QA_SIGNED",
   "certSha256": "3b301637b947b0606fada79e49bd251f6e171830dd135b40ccdd93b954a65e02",
-  "apkFileName": "gameauto-phase1-qa-arm64-v0.1.19-8fe62a4.apk",
-  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.19-8fe62a4.apk",
-  "sha256": "d7e0364c5d97f06c7a0beab6393b9ce8d226788cfd487c78654c6760dea0dc1c",
-  "sizeBytes": 42009796,
-  "notes": "Part A Game-Agnostic Autonomous Pilot MVP: multi-currency PURCHASE_SAFETY, dynamic top/bottom banner exclusion, read-only PackageManifestInspector, bundled offline ML Kit OCR with no-Play-Services fallback, game-agnostic HudMetricParser + 4-signal self-calibrating button classifier, dynamic ad-end detection (no manual duration picker), Active Probe & Measure + Multi-Horizon ROI, and streamlined Autonomous Pilot UX with collapsible Advanced Tools.",
+  "apkFileName": "gameauto-phase1-qa-arm64-v0.1.20-f3487df.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.20-f3487df.apk",
+  "sha256": "4d8a44039319e94b8838bed81cf52463aa50f321e57711ede2113d995e4c7168",
+  "sizeBytes": 42009787,
+  "notes": "UI fix: Made Stop & Release VD (Close Game), Start/Stop Autonomous Pilot, Pick/Change Game, Launch Game, Orientation, and Resolution Preset buttons always visible with full-width rows (zero horizontal scrolling).",
   "delta": {
     "format": "GADP1",
-    "baseVersionCode": 17,
-    "baseSha256": "e92c1907e58c12e34ceaf3392af7030f6c00bd9266d22f7e32e8a1a129238822",
-    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-17-to-19.gadp1",
-    "patchSizeBytes": 15497170,
-    "patchSha256": "6de987b008a440d5fce17352518d1f719cac34c90185963ea97ca32bdd029a97",
-    "fullSizeBytes": 42009796
+    "baseVersionCode": 19,
+    "baseSha256": "d7e0364c5d97f06c7a0beab6393b9ce8d226788cfd487c78654c6760dea0dc1c",
+    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-19-to-20.gadp1",
+    "patchSizeBytes": 3432230,
+    "patchSha256": "7cd770f0f4a6b7390f68e4162964686e4ba6988a5ab0fa7a2867a4db725c6feb",
+    "fullSizeBytes": 42009787
   }
 }
