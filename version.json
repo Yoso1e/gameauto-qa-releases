@@ -1,16 +1,16 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.13-4d03d6d",
-  "sha256": "be8f30ca5dc6ff748c6019a274d35e385ec3cc9cf501a11f2b1ae19f1ae33a65",
+  "versionCode": 14,
+  "versionName": "0.1.14-43e0304",
+  "sha256": "205049e0dce1823106f62db0d1441336bb5e3ec1289bb856511aad90071fc749",
   "certSha256": "3b301637b947b0606fada79e49bd251f6e171830dd135b40ccdd93b954a65e02",
-  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.13-4d03d6d.apk",
-  "notes": "Direct GPU edge-to-edge fix + Live Direct Touch passthrough + GADP1 delta updater + Shizuku Game Mode perf probe + Phase 3 Event-Based Vision AI (Dry-Run default).",
+  "apkUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/gameauto-phase1-qa-arm64-v0.1.14-43e0304.apk",
+  "notes": "Live Direct Touch Record & Replay macro recorder compiling directly to Phase 2 JSON profiles + first live GADP1 delta patch (0.70 MB vs 24.44 MB full).",
   "delta": {
-    "baseVersionCode": 12,
-    "baseSha256": "f9afe9a5567e73f4c78bae5eff54e988a76788ae18a2c98f6086fa85db7a68c5",
-    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-12-to-13.gadp1",
-    "patchSizeBytes": 2438668,
-    "patchSha256": "744a5bd994aceaeac9cf5c041a8dd438cee1e64c002306029d9659350a0f92ab",
-    "fullSizeBytes": 24362188
+    "baseVersionCode": 13,
+    "baseSha256": "be8f30ca5dc6ff748c6019a274d35e385ec3cc9cf501a11f2b1ae19f1ae33a65",
+    "patchUrl": "https://raw.githubusercontent.com/Yoso1e/gameauto-qa-releases/main/delta-13-to-14.gadp1",
+    "patchSizeBytes": 698790,
+    "patchSha256": "70dd0e92d0c550e9560ec9a7fb8e2afb07eade36235ed210e6eb6ceb39263d86",
+    "fullSizeBytes": 24444106
   }
 }
